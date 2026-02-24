@@ -1,0 +1,103 @@
+:root{
+  --bg: #0b0f24;
+  --text: rgba(255,255,255,.92);
+  --brand-navy:#283370; 
+ 
+  --ink: #0b0f24;
+  --ink2: rgba(11,15,36,.78);
+
+ 
+  --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Helvetica Neue", sans-serif;
+}
+
+*{ box-sizing: border-box; }
+html{ scroll-behavior: smooth; }
+body{
+  margin:0;
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a{ color: inherit; }
+
+:root{
+  /* Typography scale */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --fs-12: 12px;
+  --fs-13: 13px;
+  --fs-14: 14px;
+  --fs-15: 15px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-20: 20px;
+  --fs-24: 24px;
+  --fs-28: 28px;
+  --fs-34: 34px;
+
+  --lh-tight: 1.25;
+  --lh-normal: 1.55;
+  --lh-relaxed: 1.8;
+
+  --fw-500: 500;
+  --fw-600: 600;
+  --fw-700: 700;
+  --fw-800: 800;
+  --fw-900: 900;
+
+  /* Your brand color for text on white */
+  --brand-navy: #283370;
+}
+
+/* Global text rendering */
+html{
+  font-family: var(--font-sans);
+  font-size: 16px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Better default reading */
+body{
+  line-height: var(--lh-relaxed);
+}
+
+/* Default headings (you still can override in components) */
+h1{ font-size: var(--fs-34); line-height: 1.12; }
+h2{ font-size: var(--fs-24); line-height: var(--lh-tight); }
+h3{ font-size: var(--fs-20); line-height: var(--lh-tight); }
+
+/* Links */
+a{ color: inherit; }
+
+/* Buttons inherit font */
+button, input, textarea{ font: inherit; }
+
+.btn--pill{
+  background: transparent;
+  
+  border: 1px solid rgba(157,135,87,.55);
+  color: var(--brand-navy);
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+
+  
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+
+  text-transform: uppercase;
+  text-decoration:none;
+}
+
+.btn--pill:hover{
+  background: rgba(40,51,112,.06);
+}
+
+
+
+
