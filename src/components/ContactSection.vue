@@ -2,17 +2,38 @@
 import { ref } from "vue";
 import contactImg from "../assets/profile.jpg";
 import logoMark from "../assets/logo.png";
+import emailjs from "@emailjs/browser";
+
 
 const name = ref("");
 const fromEmail = ref("");
 const message = ref("");
+const status = ref("idle");
 
-function onSubmit() {
-  alert("Kiitos! Lomake on demo-tilassa (ei vielä lähetä).");
-  name.value = "";
-  fromEmail.value = "";
-  message.value = "";
+async function onSubmit() {
+  status.value = "sending";
+  try {
+    await emailjs.send(
+      import.meta.env.VITE_EMAILJS_SERVICE_ID,
+      import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+      {
+        name: name.value,
+        email: fromEmail.value,
+        message: message.value,
+      },
+      import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+    );
+
+    status.value = "success";
+    name.value = "";
+    fromEmail.value = "";
+    message.value = "";
+  } catch (err) {
+    console.error(err);
+    status.value = "error";
+  }
 }
+
 </script>
 
 <template>

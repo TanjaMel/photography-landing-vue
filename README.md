@@ -1,4 +1,5 @@
 ![Preview](./public/preview.png)
+![Preview](./public/preview(iPhone 12 Pro).png)
 
 Photography Landing (Vue 3)
 

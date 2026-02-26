@@ -124,7 +124,6 @@ onBeforeUnmount(() => {
   background: #070a1a;
 }
 
-/* background image as cover */
 .bg{
   position:absolute;
   inset:0;
@@ -135,7 +134,7 @@ onBeforeUnmount(() => {
   transition: opacity .35s ease, transform .8s ease;
 }
 
-/* overlay like dark cinematic */
+
 .overlay{
   position:absolute;
   inset:0;
